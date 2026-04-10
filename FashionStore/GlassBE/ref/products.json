@@ -1,0 +1,631 @@
+{
+  "glasses": [
+    {
+      "id": "GLS-001",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775055925/1_mdo0ns.glb",
+      "name": "Vintage Oval Glasses",
+      "subtitle": "Oval Gold Wireframe Eyeglasses",
+      "price": "$49",
+      "material": "Metal",
+      "shape": "Oval",
+      "size": "Size Medium ( 50 19 - 142 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146315/11_isrokw.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146315/12_ssjmoc.jpg",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146318/13_hkz900.jpg"
+      },
+      "descriptions": [
+        {
+          "text": "A clean oval wireframe design with slim temples and a classic retro silhouette. Ideal as an everyday frame for minimalist or vintage-inspired looks."
+        }
+      ]
+    },
+    {
+      "id": "GLS-002",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775055925/2_n4uyts.glb",
+      "name": "Classic Round Glasses",
+      "subtitle": "Round Silver Eyeglasses",
+      "price": "$45",
+      "material": "Metal",
+      "shape": "Round",
+      "size": "Size Medium ( 49 20 - 140 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146378/21_wpgpha.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146345/22_iqerjq.jpg",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146345/23_tkp5pt.jpg"
+      },
+      "descriptions": [
+        {
+          "text": "A timeless round frame with thin rims and a balanced profile. Designed to feel light on the face while preserving a refined, bookish look."
+        }
+      ]
+    },
+    {
+      "id": "GLS-003",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057734/3_oot3h2.glb",
+      "name": "Metal Round Glasses",
+      "subtitle": "Round Polished Metal Eyeglasses",
+      "price": "$52",
+      "material": "Metal",
+      "shape": "Round",
+      "size": "Size Large ( 51 19 - 145 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146346/31_vmfvmi.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146347/32_zxjykw.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146348/33_oilbpb.png"
+      },
+      "descriptions": [
+        {
+          "text": "A polished round metal frame with a modern lightweight build. The elegant circular lenses and slim bridge make it suitable for smart-casual styling."
+        }
+      ]
+    },
+    {
+      "id": "GLS-004",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057735/4_a4e62v.glb",
+      "name": "Urban Square Glasses",
+      "subtitle": "Square Black Full-Rim Glasses",
+      "price": "$39",
+      "material": "Acetate",
+      "shape": "Square",
+      "size": "Size Large ( 53 18 - 145 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146349/41_pb7pt8.jpg",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146350/42_uqxh3f.jpg",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146350/43_mdsml1.jpg"
+      },
+      "descriptions": [
+        {
+          "text": "A practical square full-rim frame with a clean urban silhouette. Designed as a versatile everyday style that works well for casual and office-inspired looks."
+        }
+      ]
+    },
+    {
+      "id": "GLS-005",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775055926/5_rpx5wr.glb",
+      "name": "Retro Sunglasses",
+      "subtitle": "Retro Amber Lens Sunglasses",
+      "price": "$59",
+      "material": "Plastic-Metal",
+      "shape": "Aviator",
+      "size": "Size Large ( 55 16 - 145 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146352/51_umwkhp.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146352/52_hw1yxc.jpg"
+      },
+      "descriptions": [
+        {
+          "text": "A retro-inspired sunglass design with warm tinted lenses and a confident profile. Great for bold styling, travel looks, or fashion-led character renders."
+        }
+      ]
+    },
+    {
+      "id": "GLS-006",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057730/6_mywzf3.glb",
+      "name": "Pixel Meme Sunglasses",
+      "subtitle": "Pixelated Black Novelty Sunglasses",
+      "price": "$18",
+      "material": "Plastic",
+      "shape": "Novelty",
+      "size": "One Size",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146353/61_mabq9k.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146354/62_pp5nbp.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146355/63_qfdzsu.png"
+      },
+      "descriptions": [
+        {
+          "text": "A playful pixel-style sunglass model inspired by internet meme aesthetics. Best suited for stylized scenes, humorous character accessories, and lightweight game props."
+        }
+      ]
+    },
+    {
+      "id": "GLS-007",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057733/7_znsdwd.glb",
+      "name": "Wayfarer Sunglasses Rims",
+      "subtitle": "Wayfarer Black Eyeglasses Rims",
+      "price": "$34",
+      "material": "Plastic",
+      "shape": "Wayfarer",
+      "size": "Size Medium ( 52 18 - 142 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146356/71_pkkl2d.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146357/72_tmoxzy.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146358/73_ccdupz.png"
+      },
+      "descriptions": [
+        {
+          "text": "A clean wayfarer rim design without lenses, offering a classic silhouette with light stylized flexibility. Suitable for virtual try-on and stylized accessory scenes."
+        }
+      ]
+    },
+    {
+      "id": "GLS-008",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057732/8_phcxkj.glb",
+      "name": "Low Poly Summer Sunglasses",
+      "subtitle": "Low Poly Rectangle Sunglasses",
+      "price": "$29",
+      "material": "Plastic",
+      "shape": "Rectangle",
+      "size": "One Size",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146359/81_qzajr4.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146359/82_ttptod.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146360/83_deyahh.png"
+      },
+      "descriptions": [
+        {
+          "text": "An optimized low-poly sunglasses model with a bright summer look. The simple angular frame is suitable for mobile scenes, casual games, and lightweight AR previews."
+        }
+      ]
+    },
+    {
+      "id": "GLS-009",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057736/9_tje8o2.glb",
+      "name": "Wraparound Sunglasses",
+      "subtitle": "Semi-Transparent Black Wraparound Sunglasses",
+      "price": "$64",
+      "material": "Plastic",
+      "shape": "Wraparound",
+      "size": "One Size",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146375/91_ib85sf.png"
+      },
+      "descriptions": [
+        {
+          "text": "A sleek wraparound sunglass design with semi-transparent dark lenses. It fits sporty, futuristic, and streetwear-inspired accessory styling."
+        }
+      ]
+    },
+    {
+      "id": "GLS-010",
+      "category": "glasses",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057733/10_vqnm03.glb",
+      "name": "Spy Round Sunglasses",
+      "subtitle": "Round PBR Spy-Style Sunglasses",
+      "price": "$47",
+      "material": "Metal",
+      "shape": "Round",
+      "size": "Size Medium ( 50 18 - 140 )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146375/101_c0q36s.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146376/102_euwinc.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146377/103_g0wgza.png"
+      },
+      "descriptions": [
+        {
+          "text": "A round sunglass model with a polished spy-inspired attitude and PBR-ready materials. Suitable for cinematic, stealth, and fashion-forward character styling."
+        }
+      ]
+    }
+  ],
+  "necklaces": [
+    {
+      "id": "NCK-001",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775058050/1_pue7g0.glb",
+      "name": "Ruby Diamond Gold Necklace",
+      "subtitle": "Low Poly Ruby & Diamond Gold Necklace",
+      "price": "$129",
+      "material": "Gold-Plated Alloy, Ruby, Crystal",
+      "shape": "Pendant",
+      "size": "Adjustable ( 42cm + 5cm extender )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146633/11_awli54.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146633/12_auxzrp.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146637/13_f5m0jv.png"
+      },
+      "descriptions": [
+        {
+          "text": "A fantasy-inspired necklace with a gold chain and a ruby centerpiece framed by crystal details. The overall design feels regal, bright, and suitable for statement styling."
+        }
+      ]
+    },
+    {
+      "id": "NCK-002",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057916/2_nbl8be.glb",
+      "name": "Medieval Choker Necklace",
+      "subtitle": "Antique Silver Medieval Choker",
+      "price": "$119",
+      "material": "Antique Silver Alloy",
+      "shape": "Collar",
+      "size": "Adjustable ( 40cm + 6cm extender )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146636/21_hbjqq7.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146603/22_x4k37x.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146605/23_vdkzsu.png"
+      },
+      "descriptions": [
+        {
+          "text": "An antique-inspired necklace with ornamental detailing and a historic silhouette. Ideal for fantasy wardrobes, costume styling, or dramatic character accessories."
+        }
+      ]
+    },
+    {
+      "id": "NCK-003",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057920/3_g1bipj.glb",
+      "name": "Ghost Pendant Necklace",
+      "subtitle": "Glass Ghost Pendant Necklace",
+      "price": "$39",
+      "material": "Glass, Silver-Plated Alloy",
+      "shape": "Pendant",
+      "size": "Adjustable ( 45cm + 5cm extender )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146605/31_ctrkfx.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146606/32_aw2ft7.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146608/33_tlemf3.png"
+      },
+      "descriptions": [
+        {
+          "text": "A whimsical ghost-shaped glass pendant necklace with a soft handcrafted feel. Great for playful, seasonal, or character-themed accessory styling."
+        }
+      ]
+    },
+    {
+      "id": "NCK-004",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775057918/4_euy7ur.glb",
+      "name": "Rune Pendant",
+      "subtitle": "Rune Engraved Pendant Necklace",
+      "price": "$54",
+      "material": "Brushed Steel",
+      "shape": "Pendant",
+      "size": "Adjustable ( 50cm chain )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146609/41_qqiny9.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146611/42_hhz496.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146611/43_xq8eqc.png"
+      },
+      "descriptions": [
+        {
+          "text": "A simple pendant necklace centered around a rune-marked charm. The design is subtle enough for daily wear while still carrying a fantasy or symbolic mood."
+        }
+      ]
+    },
+    {
+      "id": "NCK-005",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061453/5_iwyemp.glb",
+      "name": "Gold Necklace Chain",
+      "subtitle": "Classic Gold Chain Necklace",
+      "price": "$79",
+      "material": "Gold-Plated Brass",
+      "shape": "Chain",
+      "size": "Length 48cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146612/51_edkbxj.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146614/52_nvnsfy.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146615/53_styah6.png"
+      },
+      "descriptions": [
+        {
+          "text": "A straightforward gold chain necklace with a timeless profile and smooth metallic finish. Useful as a standalone piece or as a base for layering."
+        }
+      ]
+    },
+    {
+      "id": "NCK-006",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061454/6_rgnorm.glb",
+      "name": "Jashin Necklace",
+      "subtitle": "Dark Symbol Pendant Necklace",
+      "price": "$44",
+      "material": "Blackened Alloy",
+      "shape": "Symbol Pendant",
+      "size": "Adjustable ( 46cm + 4cm extender )",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146623/61_qpofub.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146624/62_iui1zd.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146616/63_nkayeh.png"
+      },
+      "descriptions": [
+        {
+          "text": "A bold symbolic necklace with a dark fantasy vibe and a recognizable circular pendant form. Made to feel dramatic, collectible, and character driven."
+        }
+      ]
+    },
+    {
+      "id": "NCK-007",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061453/7_w3nwue.glb",
+      "name": "Gemstone Necklace",
+      "subtitle": "Gemstone Statement Necklace",
+      "price": "$139",
+      "material": "Gold-Plated Alloy, Gemstone",
+      "shape": "Statement Necklace",
+      "size": "Length 43cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146617/71_ituzpi.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146618/72_owwa1x.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146619/73_rz0pz6.png"
+      },
+      "descriptions": [
+        {
+          "text": "A decorative gemstone necklace with rich color contrast and a prominent centerpiece. Best suited for elegant wardrobes, ceremonial looks, or premium product mockups."
+        }
+      ]
+    },
+    {
+      "id": "NCK-008",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061455/8_kafmul.glb",
+      "name": "Hex Necklace",
+      "subtitle": "Hexagonal Minimal Pendant Necklace",
+      "price": "$36",
+      "material": "Stainless Steel",
+      "shape": "Hexagon Pendant",
+      "size": "Length 45cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146627/81_emfabq.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146626/82_zroyzo.png"
+      },
+      "descriptions": [
+        {
+          "text": "A simple geometric necklace built around a compact hexagonal pendant. The clean design makes it easy to style as a daily accessory or a layered accent piece."
+        }
+      ]
+    },
+    {
+      "id": "NCK-009",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061452/9_azkuin.glb",
+      "name": "Pearl Necklace",
+      "subtitle": "Classic White Pearl Necklace",
+      "price": "$89",
+      "material": "Pearl, Silver-Plated Clasp",
+      "shape": "Pearl Strand",
+      "size": "Length 42cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146620/91_pu98iq.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146622/92_o1cdhx.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146628/93_xugsua.png"
+      },
+      "descriptions": [
+        {
+          "text": "A timeless pearl necklace with evenly spaced beads and a formal, refined feel. Suitable for bridal styling, classic fashion sets, and elegant portrait accessories."
+        }
+      ]
+    },
+    {
+      "id": "NCK-010",
+      "category": "necklaces",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061455/10_zzov9v.glb",
+      "name": "Tidus Necklace",
+      "subtitle": "Zanarkand-Inspired Pendant Necklace",
+      "price": "$49",
+      "material": "Silver Alloy, Blue Enamel",
+      "shape": "Symbol Pendant",
+      "size": "Length 50cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146630/101_hxud7z.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146630/102_lcryhh.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775146631/103_adzrqa.png"
+      },
+      "descriptions": [
+        {
+          "text": "A fantasy game-inspired necklace with a large pendant and bright enamel detail. Designed to look collectible, recognizable, and visually strong on character outfits."
+        }
+      ]
+    }
+  ],
+  "earrings": [
+    {
+      "id": "EAR-001",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775058095/1_tfxtpa.glb",
+      "name": "Sunflower Drop Earrings",
+      "subtitle": "Metal Sunflower Drop Earrings",
+      "price": "$59",
+      "material": "Polished Gold-Plated Alloy",
+      "shape": "Floral Drop",
+      "size": "Drop Length 4.2 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147504/11_sbrhsw.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147503/12_meb0td.png"
+      },
+      "descriptions": [
+        {
+          "text": "A detailed floral earring design shaped like a sunflower with a polished metallic finish. It combines a romantic motif with a bold statement scale."
+        }
+      ]
+    },
+    {
+      "id": "EAR-002",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775058089/2_ydz7cm.glb",
+      "name": "Modular Heart Earrings",
+      "subtitle": "Modular Heart Drop Earrings",
+      "price": "$42",
+      "material": "Silver-Plated Alloy",
+      "shape": "Heart Drop",
+      "size": "Drop Length 3.8 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147502/21_yimcgc.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147502/22_fxtrew.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147503/23_fitngj.png"
+      },
+      "descriptions": [
+        {
+          "text": "A heart-shaped earring concept with modular segments for a modern jewelry look. The silhouette feels playful, polished, and slightly fashion-forward."
+        }
+      ]
+    },
+    {
+      "id": "EAR-003",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147477/3_iah7wm.glb",
+      "name": "Basic Shape Earrings",
+      "subtitle": "Geometric Minimal Earrings",
+      "price": "$24",
+      "material": "Matte Alloy",
+      "shape": "Geometric",
+      "size": "Drop Length 2.6 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147504/31_dmik9k.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147504/32_d0mwap.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147505/33_du1w44.png"
+      },
+      "descriptions": [
+        {
+          "text": "A clean pair of geometric earrings with a minimal, easy-to-style profile. Suitable for casual wardrobes, modern styling, and lightweight accessory sets."
+        }
+      ]
+    },
+    {
+      "id": "EAR-004",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775058091/4_shcnca.glb",
+      "name": "Sapphire Pendant Earring",
+      "subtitle": "Low-Poly Sapphire Pendant Earring",
+      "price": "$37",
+      "material": "Silver Alloy, Sapphire Crystal",
+      "shape": "Pendant Drop",
+      "size": "Drop Length 4.0 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147508/41_sfovz8.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147509/42_zq1g3j.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147508/43_hlcaqm.png"
+      },
+      "descriptions": [
+        {
+          "text": "A pendant-style earring with a gemstone centerpiece and a slightly stylized silhouette. It works well as a decorative accent for fantasy or premium jewelry mockups."
+        }
+      ]
+    },
+    {
+      "id": "EAR-005",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061220/5_hxkxac.glb",
+      "name": "Candy Drop Earring",
+      "subtitle": "Candy-Inspired Drop Earring",
+      "price": "$19",
+      "material": "Plastic, Resin",
+      "shape": "Novelty Drop",
+      "size": "Drop Length 5.1 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147503/51_evecdz.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147506/52_vgeffj.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147506/53_fedvcl.png"
+      },
+      "descriptions": [
+        {
+          "text": "A novelty earring inspired by a lollipop shape, designed to look bright, playful, and youthful. Best for stylized fashion themes or cute virtual accessories."
+        }
+      ]
+    },
+    {
+      "id": "EAR-006",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061220/6_tavnb4.glb",
+      "name": "Golden Earrings",
+      "subtitle": "Classic Golden Hoop Earrings",
+      "price": "$46",
+      "material": "Gold-Plated Brass",
+      "shape": "Hoop",
+      "size": "Diameter 3.2 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147506/61_mo9igw.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147509/62_disbks.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147504/63_zuadrv.png"
+      },
+      "descriptions": [
+        {
+          "text": "A classic pair of gold-toned earrings with a straightforward, versatile shape. The polished finish and simple proportions make them easy to pair with many looks."
+        }
+      ]
+    },
+    {
+      "id": "EAR-007",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061221/7_o3clrn.glb",
+      "name": "Alien Earring",
+      "subtitle": "Sci-Fi Alien Charm Earring",
+      "price": "$21",
+      "material": "Resin, Alloy",
+      "shape": "Charm Drop",
+      "size": "Drop Length 4.5 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147506/71_lurpuu.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147507/72_kkth9d.png"
+      },
+      "descriptions": [
+        {
+          "text": "A quirky earring built around an alien-inspired charm for a bold, alternative aesthetic. Designed to stand out in stylized or character-focused accessory sets."
+        }
+      ]
+    },
+    {
+      "id": "EAR-008",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061221/8_elqtlk.glb",
+      "name": "Stars Earrings",
+      "subtitle": "Dangling Star Earrings",
+      "price": "$28",
+      "material": "Silver-Plated Alloy",
+      "shape": "Star Drop",
+      "size": "Drop Length 3.9 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147508/81_vzubl0.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147503/82_p8tg4x.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147504/83_qxo8vl.png"
+      },
+      "descriptions": [
+        {
+          "text": "A pair of dangling star earrings with a bright youthful silhouette. The design is simple, decorative, and easy to use for both casual and dreamy fashion themes."
+        }
+      ]
+    },
+    {
+      "id": "EAR-009",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061220/9_vdx5in.glb",
+      "name": "Potara Earrings",
+      "subtitle": "Anime-Inspired Potara Earrings",
+      "price": "$33",
+      "material": "Gold Alloy, Green Crystal",
+      "shape": "Orb Drop",
+      "size": "Drop Length 4.1 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147501/91_bssydj.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147502/92_s1l9av.png"
+      },
+      "descriptions": [
+        {
+          "text": "An anime-inspired earring pair with a distinctive orb drop and metallic top section. It feels collectible, recognizable, and ideal for character or cosplay styling."
+        }
+      ]
+    },
+    {
+      "id": "EAR-010",
+      "category": "earrings",
+      "url": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775061221/10_dnkujq.glb",
+      "name": "Pop Statement Earring",
+      "subtitle": "Bold Acrylic Statement Earring",
+      "price": "$22",
+      "material": "Acrylic, Alloy",
+      "shape": "Statement Drop",
+      "size": "Drop Length 5.0 cm",
+      "imagesByColor": {
+        "View 1": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147499/101_qjzrpq.png",
+        "View 2": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147501/102_fjug6h.png",
+        "View 3": "https://res.cloudinary.com/de0g9idw4/image/upload/v1775147500/103_eie92j.png"
+      },
+      "descriptions": [
+        {
+          "text": "A bold acrylic statement earring designed for colorful pop-fashion styling. Suitable for stylized characters, playful outfits, and standout accessory sets."
+        }
+      ]
+    }
+  ]
+}
